@@ -16,7 +16,7 @@ It is possible to obtain a grid size outside of the specified boundaries by acce
 - FIXED: 17/11/2026\
 The grid lines appear disabled by default when clicking `Reset Canvas` with a high number in the `Grid Size` input box after accepting the `alert()`. It is suspected this error is due to the `15/11/2026 Patch` however it does not affect any functionalities of the webpage.
 
-- The default cursor hovering draw mode can be known to cause a "stuttering" effect when moving fast. This is presumably because the browser cannot process enough requests per second to track every point the cursor travels over, in return skipping a large amount during travel.
+- The default cursor hovering draw mode can be known to cause a "stuttering" effect when moving fast. This is presumably because the browser cannot process enough requests per second to track every point the cursor travels over, in return skipping a large amount of cells during travel.
 #
 
 Hosted at [dylanmoore.uk](https://sketch.dylanmoore.uk)  
